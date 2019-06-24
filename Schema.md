@@ -67,26 +67,6 @@
 * `video_id` references `videos`
 * `genre_id` references `genres` 
 
-## characters
-| Column Name  | Data Type | Details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | not null, primary key |
-| `character`  | string    | not null, indexed     |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datetime  | not null              |
-* index on `character`
-
-## video_characters
-| Column Name      | Data Type | Details               |
-|-------------     |-----------|-----------------------|
-| `id`             | integer   | not null, primary key |
-| `video_id`       | integer   | not null, foreign key |
-| `character_id`   | integer   | not null, foreign key |
-| `created_at`     | datetime  | not null              |
-| `updated_at`     | datetime  | not null              |
-* `video_id` references `videos`
-* `character_id` references `characters` 
-
 ## lists
 | Column Name  | Data Type | Details                        |
 |--------------|-----------|--------------------------------|
