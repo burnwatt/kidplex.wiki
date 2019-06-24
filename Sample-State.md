@@ -7,7 +7,9 @@
         id: 4,
         title: "Toy Story",
         synopsis: "A cowboy doll is profoundly threatened and jealous when a new spaceman figure supplants him as 
-                   top toy in a boy's room."
+                   top toy in a boy's room.",
+        year: '1995',
+        url: 'aws.videohosting.awesome/jkfhkjfh43809ujfsdkldsf',
       },
     },
     genres: {
