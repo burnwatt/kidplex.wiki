@@ -26,27 +26,6 @@
 * index on `title, unique: true`
 * index on `url, unique: true`
 
-## castings
-| Column Name  | Data Type | Details               |
-|--------------|-----------|-----------------------|
-| `id`         | integer   | not null, primary key |
-| `video_id`   | integer   | not null, foreign key |
-| `cast_id`    | integer   | not null, foreign key |
-| `casting`    | string    | not null              |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datetime  | not null              |
-* `video_id` references `videos`
-* `cast_id` references `cast`
-
-## cast
-| Column Name  | Data Type | Details               |
-|------------- |-----------|-----------------------|
-| `id`         | integer   | not null, primary key |
-| `name`       | string    | not null, indexed     |
-| `created_at` | datetime  | not null              |
-| `updated_at` | datetime  | not null              |
-* index on `name`
-
 ## genres
 | Column Name  | Data Type | Details               |
 |--------------|-----------|-----------------------|
@@ -78,3 +57,4 @@
 | `updated_at` | datetime  | not null                       |
 * `user_id` references `users`
 * `video_id` references `videos`
+* index on `[user_id, video_id], unique: true`
