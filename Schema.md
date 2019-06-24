@@ -1,5 +1,5 @@
 # Database Schema
-## Users
+## users
 | Column Name       | Data Type | Details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -11,17 +11,19 @@
 | `updated_at`      | datetime  | not null                  |
 * index on `username, unique: true`
 
-## Videos
+## videos
 | Column Name  | Data Type | Details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
 | `title`      | string    | not null, indexed     |
 | `synopsis`   | string    | not null              |
 | `year`       | integer   | not null              |
-| `genre_id`   | integer   | not null              |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
-## Castings
-## Genres
-## Characters
-## Lists
+## castings
+## actors
+## genres
+## video_genres
+## characters
+## video_characters
+## lists
