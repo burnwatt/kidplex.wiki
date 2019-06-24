@@ -1,4 +1,5 @@
 # Welcome to the KidPlex wiki!
+Welcome to the KidPlex Wiki page. Here you will find all of the necessary documentation outlining the implementation of this project.
 
 * [MVP List](https://github.com/burnwatt/kidplex/wiki/MVP-List)
 * [Database Schema](https://github.com/burnwatt/kidplex/wiki/Schema)
