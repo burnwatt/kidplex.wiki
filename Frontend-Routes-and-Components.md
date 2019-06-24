@@ -9,17 +9,17 @@ Component organization is structured as below:
 
 ## Front-end Routes
 The following routes will render components from `<App />`:
-* /
+* `/`
    * redirects to /browse
-* /browse
+* `/browse`
     * HeroComponent
     * GenreComponent
-* /login
+* `/login`
     * SessionForm
-* /signup
+* `/signup`
     * SessionForm
-* /watch/:video_id
+* `/watch/:video_id`
     * VideoShowComponent
-* /users/:user_id
+* `/users/:user_id`
     * UserComponent
     * ListComponent
