@@ -16,12 +16,12 @@
       1: {
         id: 1,
         genre: "Pixar",
-        video_ids: {[4, 13, 42, 2, 5]} 
+        videoIds: {[4, 13, 42, 2, 5]} 
       },
       2: {
         id: 2,
         genre: "Superheroes",
-        video_ids: {[13, 23, 52, 7]} ,
+        videoIds: {[13, 23, 52, 7]} ,
       },
     users: {
       13: {
@@ -31,7 +31,7 @@
     },
     list: {
       id: 13,
-      video_ids: {[4]} 
+      videoIds: {[4]} 
       }
     }
   },
