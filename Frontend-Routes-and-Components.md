@@ -13,7 +13,7 @@ The following routes will render components from `<App />`:
    * redirects to /browse
 * /browse
     * HeroComponent
-    * GenreLists
+    * GenreComponent
 * /login
     * SessionForm
 * /signup
