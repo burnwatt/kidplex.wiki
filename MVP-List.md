@@ -11,9 +11,9 @@ KidPlex is a kid themed Netflix clone designed to stream curated video content t
     * Logged in users are able to navigate to and play videos without encountering bugs
     * Video pages are adequately styled
     * Database is properly seeded with videos for demonstration
-1. ### MyList (8-16 hours)
-    * Users are able to create/edit/delete movies to their list without encountering bugs
-    * MyList components are adequately styled
+1. ### WatchList (8-16 hours)
+    * Users are able to create/edit/delete movies to their watch list without encountering bugs
+    * WatchList components are adequately styled
 1. ### Genres (8-16 hours)
     * Users are able to view videos by genres associated with each video
     * Genre navigation is adequately styled and seeded
