@@ -22,4 +22,4 @@ The following routes will render components from `<App />`:
     * VideoShowComponent
 * `/users/:userId`
     * UserComponent
-    * ListComponent
+    * WatchListComponent
