@@ -18,6 +18,14 @@
 * `DELETE /api/session`
     * User logout
 
+## WatchList
+* `POST /api/users/:id/watch-list`
+    * Adds video to `user`'s watchlist
+* `GET /api/users/:id/watch-list`
+    * Returns `user`'s watchlist
+* `DELETE /api/users/:id/watch-list`
+    * Removes video from `user`'s watchlist
+
 ## Genres
 * `GET /api/genres`
     * Retrieves genres
@@ -25,7 +33,7 @@
     * Retrieves movies from specific genre
 
 ## Videos
-* `GET /api/browse`
-    * Videos index/homepage
-* `GET /api/browse/:id`
-    * Retrieves video (Video SHOW page)
+* `GET /api/videos`
+    * Video index
+* `GET /api/video/:id`
+    * Retrieves specific video given id provided
