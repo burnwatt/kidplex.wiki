@@ -46,7 +46,7 @@
 * `video_id` references `videos`
 * `genre_id` references `genres` 
 
-## lists
+## watch_lists
 | Column Name  | Data Type | Details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
