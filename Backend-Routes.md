@@ -19,12 +19,15 @@
     * User logout
 
 ## WatchList
-* `POST /api/users/:id/watch-list`
-    * Adds video to `user`'s watchlist
-* `GET /api/users/:id/watch-list`
+* `PATCH /api/users/:user_id/watch-lists/:video_id`
+    * Adds/removes `video` to `user`'s watchlist
+* `GET /api/users/:user_id/watch-lists`
     * Returns `user`'s watchlist
-* `DELETE /api/users/:id/watch-list`
-    * Removes video from `user`'s watchlist
+* `POST /api/users/:user_id/watch-lists`
+    * Creates `user`'s watchlist
+* `DELETE /api/users/:user_id/watch-lists`
+    * Deletes `user`'s watchlist
+
 
 ## Genres
 * `GET /api/genres`
