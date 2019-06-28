@@ -20,11 +20,9 @@
 | `title`      | string    | not null, indexed             |
 | `synopsis`   | string    | not null                      |
 | `year`       | integer   | not null                      |
-| `url`        | string    | not null, index, unique: true |
 | `created_at` | datetime  | not null                      |
 | `updated_at` | datetime  | not null                      |
 * index on `title, unique: true`
-* index on `url, unique: true`
 
 ## genres
 | Column Name  | Data Type | Details               |
